@@ -13,15 +13,14 @@ Word_freq.extend([(len(words),words)]): Used extend to extend list by appending 
  
 [[https://github.com/vmanvitha3/PythonAndDeepLearning/blob/master/InClass2/Documentation/LongestWordLength.JPG]]
 
-
 2) Read a file which contains one word in each line. Then Calculate the character frequency in each line. Write down the result in another file:
-[[]]
+[[https://github.com/vmanvitha3/PythonAndDeepLearning/blob/master/InClass2/Documentation/Character_Frequency_Revised.JPG]]
 
+[[https://github.com/vmanvitha3/PythonAndDeepLearning/blob/master/InClass2/Documentation/Character_Frequency_Revised_Outputfile.JPG]]
 
 3)Count the number of words in a file and print the output:
 [[https://github.com/vmanvitha3/PythonAndDeepLearning/blob/master/InClass2/Documentation/WordsCount.JPG]]
 [[https://github.com/vmanvitha3/PythonAndDeepLearning/blob/master/InClass2/Documentation/revisedWords.JPG]]
-
 
 4) Draw a Game board  
 This one is 3x3 (like in tic tac toe). Obviously, they come in many other sizes (8x8 for chess)
